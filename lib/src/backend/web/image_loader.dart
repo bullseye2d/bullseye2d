@@ -11,7 +11,7 @@ class WebImageLoaderBackend implements ImageLoaderBackend {
     final blob = Blob([bytes.toJS].toJS);
     final objectUrl = URL.createObjectURL(blob);
     try {
-      return _loadFromUrl(objectUrl);
+      return await _loadFromUrl(objectUrl);
     } finally {
       URL.revokeObjectURL(objectUrl);
     }
