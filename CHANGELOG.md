@@ -1,6 +1,8 @@
-## 2.0.05
+## 2.0.5
 
-- Updated Dart Depdendency Constraints
+- Updated Dart Dependency Constraints
+- Fixed SDL3 library loading with sdl3 2.12 (`SdlDynamicLibraryService.entries` was removed)
+- Fixed web image decoding revoking the object URL before the image was loaded
 
 ## 2.0.4
 

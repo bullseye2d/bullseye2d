@@ -16,8 +16,9 @@ void loadSDL3() {
   final service = SdlDynamicLibraryService();
   final searchDirs = _getLibSearchDirs();
 
-  for (final key in ['sdl', 'image', 'mixer', 'ttf']) {
-    final defaultName = service.entries[key]!;
+  const baseNames = {'sdl': 'SDL3', 'image': 'SDL3_image', 'mixer': 'SDL3_mixer', 'ttf': 'SDL3_ttf'};
+  for (final MapEntry(:key, value: name) in baseNames.entries) {
+    final defaultName = Platform.isWindows ? '$name.dll' : (Platform.isMacOS ? 'lib$name.dylib' : 'lib$name.so');
     for (final dir in searchDirs) {
       final fullPath = p.join(dir, defaultName);
       if (File(fullPath).existsSync()) {
