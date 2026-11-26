@@ -1,3 +1,7 @@
+## 2.0.6
+
+- Updated to sdl3 3.x (requires Dart 3.14)
+
 ## 2.0.5
 
 - Updated Dart Dependency Constraints

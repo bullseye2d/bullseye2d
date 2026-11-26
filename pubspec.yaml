@@ -1,6 +1,6 @@
 name: bullseye2d
 description: A cross-platform 2D game library for Dart that supports a WebGL2 backend as well as native support for Windows, Mac and Linux via SDL3.
-version: 2.0.5
+version: 2.0.6
 repository: https://github.com/bullseye2d/bullseye2d
 
 executables:
@@ -14,7 +14,7 @@ dependencies:
   ffi: ^2.2.0
   http: ^1.6.0
   path: ^1.9.1
-  sdl3: ^2.9.0
+  sdl3: ^3.1.5
   shelf: ^1.4.2
   shelf_static: ^1.1.3
   vector_math: ^2.4.0
